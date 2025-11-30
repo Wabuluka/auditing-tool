@@ -2,7 +2,7 @@
 
 # ICPAU React Frontend
 
-![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/Wabuluka/audit-tool-rev?utm_source=oss&utm_medium=github&utm_campaign=Wabuluka%2Faudit-tool-rev&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
+![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/Wabuluka/auditing-tool?utm_source=oss&utm_medium=github&utm_campaign=Wabuluka%2Fauditing-tool&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
 
 📌 Overview
 
