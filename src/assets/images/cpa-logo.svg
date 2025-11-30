@@ -1,0 +1,8 @@
+<svg width="180" height="40" viewBox="0 0 300 70" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ICPAU">
+  <rect width="300" height="70" fill="white"/>
+  <g fill="#103a63">
+    <text x="10" y="45" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">CPA</text>
+    <text x="115" y="45" font-family="Arial, Helvetica, sans-serif" font-size="14">INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS</text>
+    <text x="115" y="60" font-family="Arial, Helvetica, sans-serif" font-size="14">OF UGANDA</text>
+  </g>
+</svg>
